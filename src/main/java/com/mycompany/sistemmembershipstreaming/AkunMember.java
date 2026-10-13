@@ -1,6 +1,6 @@
 package com.mycompany.sistemmembershipstreaming;
 
-public class AkunMember {
+public abstract class AkunMember {
     protected String namaPengguna;
     protected double hargaDasar;
 
@@ -9,9 +9,7 @@ public class AkunMember {
         this.hargaDasar = hargaDasar;
     }
 
-    public double hitungBiayaBulanan() {
-        return hargaDasar;
-    }
+    public abstract double hitungBiayaBulanan();
 
     public void perbaruiFitur(String namaFitur) {
         System.out.println("Sistem: Fitur '" + namaFitur + "' telah diperbarui untuk " + namaPengguna + ".");
