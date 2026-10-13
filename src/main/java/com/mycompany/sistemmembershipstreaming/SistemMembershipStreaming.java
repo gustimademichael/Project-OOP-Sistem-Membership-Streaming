@@ -8,6 +8,12 @@ public class SistemMembershipStreaming {
         System.out.println("Nama Pengguna : " + member.getNamaPengguna());
         System.out.println("Tipe Paket    : " + member.getClass().getSimpleName());
         System.out.println("Total Tagihan : Rp" + member.hitungBiayaBulanan());
+
+        if (member instanceof FasilitasEksklusif) {
+            FasilitasEksklusif eksklusif = (FasilitasEksklusif) member;
+            eksklusif.cetakFasilitasEksklusif();
+            System.out.println("Bonus Poin    : " + eksklusif.hitungBonusPoin() + " poin");
+        }
         System.out.println("----------------------");
     }
 
@@ -16,7 +22,7 @@ public class SistemMembershipStreaming {
         AkunMember[] daftarPengguna = new AkunMember[3];
 
         System.out.println("==========================================");
-        System.out.println("  INPUT DATA PENGGUNA STREAMING (3 ORANG)");
+        System.out.println("  INPUT DATA PENGGUNA STREAMING (5 ORANG)");
         System.out.println("==========================================");
 
         for (int i = 0; i < daftarPengguna.length; i++) {
