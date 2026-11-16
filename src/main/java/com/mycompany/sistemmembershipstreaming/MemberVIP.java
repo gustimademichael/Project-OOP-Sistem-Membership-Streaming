@@ -1,10 +1,14 @@
 package com.mycompany.sistemmembershipstreaming;
 
 public class MemberVIP extends AkunMember implements FasilitasEksklusif {
+    private static final long serialVersionUID = 1L;
     private double biayaVIP;
 
-    public MemberVIP(String namaPengguna, double hargaDasar, double biayaVIP) {
-        super(namaPengguna, hargaDasar);
+    public MemberVIP(String namaPengguna, double hargaDasar, double biayaVIP, MetodePembayaran metodePembayaran) throws PaketStreamingException {
+        super(namaPengguna, hargaDasar, metodePembayaran);
+        if (biayaVIP < 0) {
+            throw new PaketStreamingException("Biaya VIP tidak boleh bernilai negatif!");
+        }
         this.biayaVIP = biayaVIP;
     }
 

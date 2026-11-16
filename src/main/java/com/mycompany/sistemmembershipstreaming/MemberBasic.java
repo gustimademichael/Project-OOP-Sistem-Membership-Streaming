@@ -1,9 +1,10 @@
 package com.mycompany.sistemmembershipstreaming;
 
 public class MemberBasic extends AkunMember {
-    
-    public MemberBasic(String namaPengguna, double hargaDasar) {
-        super(namaPengguna, hargaDasar);
+    private static final long serialVersionUID = 1L;
+
+    public MemberBasic(String namaPengguna, double hargaDasar, MetodePembayaran metodePembayaran) throws PaketStreamingException {
+        super(namaPengguna, hargaDasar, metodePembayaran);
     }
 
     @Override
