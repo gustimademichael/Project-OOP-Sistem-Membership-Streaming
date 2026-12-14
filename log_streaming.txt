@@ -1,0 +1,5 @@
+Pendaftaran Member: michael | Paket: MemberBasic | Tagihan: Rp10000.0
+Update Fitur: michael | Keterangan: 4k (AKTIF)
+Pendaftaran Member: Miguel | Paket: MemberPremium | Tagihan: Rp60000.0
+[2026-12-15 02:04:57] Pendaftaran Member: Michael Mahatma | Paket: MemberPremium | Tagihan: Rp80.000
+[2026-12-15 02:10:17] Pendaftaran Member: Umar | Paket: MemberVIP | Tagihan: Rp120.000

@@ -1,4 +1,4 @@
-package com.mycompany.sistemmembershipstreaming;
+package com.mycompany.sistemmembershipstreaming.model;
 
 import java.io.Serializable;
 
